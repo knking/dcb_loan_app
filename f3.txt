@@ -1,2 +1,8 @@
  some text added in f3 file
+<<<<<<< HEAD
+ 
+
  some data
+=======
+ added text to check conflict in same file
+>>>>>>> 97a3f0bc5b55e909928525405647556e17208de4
